@@ -1,0 +1,662 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+<meta charset="UTF-8">
+
+<title>Una sorpresa para ti ❤️</title>
+
+
+<link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600&family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+
+<link rel="stylesheet" href="styles.css">
+
+
+</head>
+
+
+<body>
+
+
+<!-- SOBRE -->
+
+
+<div id="inicio" class="pantalla">
+
+
+<div class="sobre" onclick="abrirCarta()">
+
+
+<div class="tapa"></div>
+
+
+<div class="sobreContenido">
+
+
+<div class="sello">
+❤️
+</div>
+
+
+<h2>
+Para MJ
+</h2>
+
+
+<p>
+Una carta especial para ti
+</p>
+
+
+<span>
+Toca el sobre 💌
+</span>
+
+
+</div>
+
+
+</div>
+
+
+
+
+<!-- CARTA -->
+
+
+<div id="cartaMensaje" class="carta oculto">
+
+
+<h2 id="tituloCarta">
+
+Hola mi japonesa MJ ✨
+
+</h2>
+
+
+
+<p id="textoCarta">
+
+
+Hice esta pequeña página porque mereces algo más que un simple mensaje de whatsapp.
+
+
+<br><br>
+
+
+Quería hacer algo diferente para ti, algo que puedas guardar como un pequeño recuerdo.
+
+
+</p>
+
+
+
+
+<button id="btnCarta" onclick="siguienteCarta()">
+
+Continuar 💌
+
+</button>
+
+
+
+</div>
+
+
+</div>
+
+
+
+
+
+
+
+<!-- ALBUM 1 -->
+
+
+<div id="album" class="album" style="display:none">
+
+
+<h1>
+📸 Nuestros pequeños recuerdos ❤️
+</h1>
+
+
+<p>
+Cada foto guarda una historia ✨
+</p>
+
+
+
+<div class="galeria">
+
+
+
+<div class="polaroid" onclick="girar(this)">
+
+<div class="frente">
+
+<img src="img/recuerdo1.png">
+
+<p>
+Un momento bonito ❤️
+</p>
+
+</div>
+
+
+<div class="atras">
+
+Ese día estuvimos ahí jugando minecraft... ✨
+
+<br><br>
+
+Aunque jugamos horas, parecía que el tiempo se detenía por lo bien que lo pasábamos 💌
+
+
+</div>
+
+</div>
+
+
+
+
+
+
+<div class="polaroid" onclick="girar(this)">
+
+<div class="frente">
+
+<img src="img/recuerdo2.png">
+
+<p>
+Te conocí aquí 💕
+
+</p>
+
+</div>
+
+
+<div class="atras">
+
+
+Te conocí en este Facebook tuyo,
+entraste en mi vida cuando mi mundo estaba gris.
+
+<br><br>
+
+Con tu presencia todo empezó a tener más color ❤️
+
+
+</div>
+
+</div>
+
+
+
+
+
+
+
+<div class="polaroid" onclick="girar(this)">
+
+
+<div class="frente">
+
+<img src="img/recuerdo3.jpeg">
+
+
+<p>
+Hasta actualmente ✨
+</p>
+
+</div>
+
+
+
+<div class="atras">
+
+
+Siempre quise hacer este trend y sé que lo hiciste para no estar triste.
+
+
+<br><br>
+
+
+Pero mira, amo ese corazón bonito que tienes 💌
+
+
+</div>
+
+
+</div>
+
+
+
+</div>
+
+
+
+
+
+<button onclick="siguienteAlbum()">
+
+Ver más recuerdos ➡️
+
+</button>
+
+
+
+</div>
+
+
+
+
+
+
+
+
+
+<!-- ALBUM 2 -->
+
+
+<div id="album2" class="album" style="display:none">
+
+
+<h1>
+💌 Más recuerdos contigo ❤️
+</h1>
+
+
+<p>
+Porque una sola galería no alcanza ✨
+</p>
+
+
+
+
+
+<div class="galeria">
+
+
+
+
+
+<div class="polaroid" onclick="girar(this)">
+
+
+<div class="frente">
+
+<img src="img/recuerdo4.jpeg">
+
+<p>
+Este momento💕
+</p>
+
+
+</div>
+
+
+
+<div class="atras">
+
+
+No te mentire aqui salte de alegria por que senti bonito ok?? asjajasj
+
+
+<br><br>
+
+Aunque parezca pequeño, para mí significa mucho ❤️
+
+
+</div>
+
+
+</div>
+
+
+
+
+
+
+
+
+<div class="polaroid" onclick="girar(this)">
+
+
+<div class="frente">
+
+<img src="img/recuerdo5.jpeg">
+
+<p>
+no me importa ✨
+</p>
+
+</div>
+
+
+
+<div class="atras">
+
+no me importa si estas arreglada o no antes mis ojos de mapache siempre te veras perfecta 💌
+
+</div>
+
+
+
+</div>
+
+
+
+
+
+
+
+
+
+<div class="polaroid" onclick="girar(this)">
+
+
+<div class="frente">
+
+<img src="img/recuerdo6.jpeg">
+
+
+<p>
+Esta foto me encanta ❤️
+</p>
+
+</div>
+
+
+
+<div class="atras">
+
+
+Me encanta porque te ves como siempre te soñe como una princesa toda hermosa uwu
+
+
+<br><br>
+
+Me encantas✨
+
+
+</div>
+
+
+</div>
+
+
+
+</div>
+
+
+
+
+
+
+<button onclick="mostrarTrend()">
+
+Ver algo más antes del test ✨
+
+</button>
+
+
+
+</div>
+
+
+
+
+
+
+
+
+
+<!-- TREND -->
+
+
+<div id="trend" class="album" style="display:none">
+
+
+<h1>
+
+✨ Trend que quise hacer ❤️
+
+</h1>
+
+
+
+<h2>
+
+Ya que tú estás ahí 💌
+
+</h2>
+
+
+
+
+<p>
+
+
+Tenía este fondo bonito y pensé...
+
+
+<br>
+
+
+"¿Por qué no hacer algo especial contigo dentro?" ✨
+
+
+<br><br>
+
+
+Un pequeño recuerdo más antes del test ❤️
+
+
+</p>
+
+
+
+
+
+<video width="400" controls autoplay>
+
+
+<source src="video/trend.mp4" type="video/mp4">
+
+
+</video>
+
+
+
+
+
+<br>
+
+
+
+<button onclick="irTest()">
+
+
+Ahora sí... empezar test 💌
+
+
+</button>
+
+
+
+</div>
+
+
+
+
+
+
+
+
+
+<!-- TEST -->
+
+
+<div id="test" class="container" style="display:none">
+
+
+
+<h1>
+
+💌 Nuestro pequeño test de prueba JAJAJA
+
+</h1>
+
+
+
+
+
+<div class="barra">
+
+<div id="progreso"></div>
+
+</div>
+
+
+
+
+
+<h3 id="contador"></h3>
+
+
+
+
+
+
+
+<div class="pregunta-box">
+
+
+
+<h2 id="pregunta"></h2>
+
+
+
+
+<div id="opciones" class="opciones">
+
+
+</div>
+
+
+
+</div>
+
+
+
+
+
+
+<img id="imagenPregunta">
+
+
+<!-- MENSAJE CUANDO FALLA -->
+
+<p id="mensajeError"></p>
+
+
+
+
+
+</div>
+
+
+
+
+
+
+
+
+
+<!-- FINAL -->
+
+
+
+<div id="final" style="display:none;text-align:center">
+
+
+<h1>
+
+❤️ Llegaste al final ❤️
+
+</h1>
+
+
+
+
+
+<div id="mensajeFinal" class="carta">
+
+</div>
+
+
+
+
+
+
+<button onclick="mostrarVideo()">
+
+
+🎬 Ver nuestra sorpresa
+
+
+</button>
+
+
+
+
+
+
+
+<div id="videoFinal" style="display:none">
+
+
+<h2>
+
+Para ti ❤️
+
+</h2>
+
+
+
+
+
+<video width="400" controls autoplay>
+
+
+<source src="video/cumpleaños.mp4" type="video/mp4">
+
+
+</video>
+
+
+</div>
+
+
+
+</div>
+
+
+
+
+
+
+
+
+
+<script src="script.js"></script>
+
+
+</body>
+
+
+</html>
